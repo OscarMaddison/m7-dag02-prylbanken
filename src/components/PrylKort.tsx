@@ -18,7 +18,6 @@ type PrylKortProps = {
 };
 
 export default function PrylKort({ pryl }: PrylKortProps) {
-  void pryl;
   return <article className={styles.kort}>
     <div className={styles.bild} aria-hidden="true">{pryl.emoji}</div>
     <h3>{pryl.namn}</h3>
